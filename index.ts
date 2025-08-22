@@ -1,0 +1,10 @@
+import "./ex1_person";
+import "./ex2_student";
+import "./ex3_car";
+import "./ex4_rectangle";
+import "./ex5_bankAccount";
+import "./ex6_book";
+import "./ex7_user";
+import "./ex8_product";
+import "./ex9_animal";
+import "./ex10_account";
